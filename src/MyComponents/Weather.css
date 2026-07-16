@@ -1,0 +1,50 @@
+.weather{
+    place-self: center;
+    padding: 40px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: linear-gradient(45deg,#04102d,#500ae4);
+}
+.forecast_card{
+    display: flex;
+    flex-wrap: warp;
+    color: #fff;
+    border-radius: 10px;
+    background-color: #3f2479;
+    gap: 10px;
+}
+.forecast{
+     justify-content: space-between;
+
+}
+.forecast h3{
+    color: #fff;
+
+}
+.sun_data{
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+    margin-left: 0;
+    gap: 40px;
+
+}
+.weather_data{
+    justify-content: space-between;
+    gap: 20px;
+}
+.weather_data .col{
+    display: flex;
+    /* flex-direction: column; */
+    color: #fff;
+    
+}
+.location{
+    color: #fff;
+}
+.temperature{
+    color: #fff;
+
+}
